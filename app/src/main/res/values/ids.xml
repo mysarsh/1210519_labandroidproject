@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="main" type="id" />
+    <item name="listIncome" type="id" />
+    <item name="btnAddIncome" type="id" />
+    <item name="etDescription" type="id" />
+    <item name="etCategory" type="id" />
+    <item name="etAmount" type="id" />
+</resources>

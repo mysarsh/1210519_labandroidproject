@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#006D77</color>
+    <color name="primary_dark">#004D57</color>
+    <color name="secondary">#83C5BE</color>
+    <color name="secondary_variant">#B2DDD8</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="teal_200">#B2DDD8</color>
+    <color name="teal_700">#006D77</color>
+    
+    <color name="card_background">@color/secondary</color>
+    
+    <color name="income_green">#4CAF50</color>
+    <color name="expense_red">#FF6B6B</color>
+    <color name="balance_teal">@color/secondary</color>
+</resources>
